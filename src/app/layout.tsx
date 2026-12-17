@@ -212,7 +212,7 @@ export default function RootLayout({
         <Script
           src="https://beta.leadconnectorhq.com/loader.js"
           data-resources-url="https://beta.leadconnectorhq.com/chat-widget/loader.js"
-          data-widget-id="6a0b30308dd781334c57af7c"
+          data-widget-id="6b246576774d6225c921af7e"
           strategy="afterInteractive"
         />
 
