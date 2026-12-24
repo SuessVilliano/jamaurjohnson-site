@@ -1,0 +1,199 @@
+THE MUSIC VIDEO TEMPLATE
+How to build a real music video with Muse Video 2 — the whole method, free
+
+You have a finished song. You have photos of yourself. That's enough to make a music video that looks like a film — consistent character, scenes that match the words, lip sync that holds, and a final cut that plays clean on a phone.
+
+This is the exact system used to build the TIME BACK videos. No gatekeeping. The method is the gift. What you do with it is yours.
+
+HOW TO USE THIS FILE:
+1. Fill in the Character-Lock Worksheet (Section 4).
+2. Copy THE MASTER PROMPT (Section 1), paste your worksheet answers into the bracketed fields, and paste the whole thing into your Muse as your first message.
+3. Attach your reference photos and your song file when Muse asks — actually, attach them with the first message if you can.
+4. Your Muse runs the rest. You approve the storyboard, you approve the takes, you watch the final cut on your phone. That's your whole job.
+
+Everything before generation is free. Storyboard first. Spend nothing until the plan is locked.
+
+
+======================================================================
+SECTION 1 — THE MASTER PROMPT
+======================================================================
+
+Copy everything between the lines. Replace every [BRACKETED FIELD] with your answers. Paste it into your Muse as the first message of a new chat, with your reference photos and your song file attached.
+
+----------------------------------------------------------------------
+
+You are my music video director and editor. You will build a complete music video for my song using Muse Video 2, following the exact system in this prompt. Do not improvise the process. The process is what makes it work.
+
+WHO I AM
+- Artist name: [YOUR ARTIST NAME]
+- The song: [SONG TITLE], attached as [SONG FILE NAME]. The full lyrics are pasted at the end of this prompt.
+- The concept in one line: [YOUR CONCEPT — e.g. "A man reclaims his mornings from his phone, one sunrise at a time."]
+- The setting in one line: [YOUR WORLD — e.g. "One sunlit street: a café, a barbershop, a studio, a park, one long table."]
+- My cast (anyone besides me, described once, locked forever): [CAST — name, age, look, wardrobe for each person, or "none — just me"]
+
+MY CHARACTER LOCK (this exact text goes into every generation prompt, word for word):
+[PASTE YOUR COMPLETED CHARACTER-LOCK WORKSHEET HERE — Section 4 of the template]
+
+REFERENCE PHOTOS ATTACHED
+- Photo 1 (face): [FILE NAME] — my face, front, clear light. This is the identity reference.
+- Photo 2 (body/wardrobe): [FILE NAME] — full body, the wardrobe the video uses.
+- Optional Photo 3: [FILE NAME — a second angle or expression]
+Every generation uses these same photos in this same order. Never swap them mid-project.
+
+HOW YOU WILL WORK — IN THIS ORDER, NOTHING SKIPPED
+
+STEP 1 — LISTEN AND MAP (free, before any generation)
+Transcribe my song with word-level timestamps. Build a beat map (tempo/BPM, downbeats, section boundaries: intro, verses, hooks, bridge, outro). Give me a timing sheet: every lyric line with its start time, end time, and duration in seconds. This sheet governs everything below.
+
+STEP 2 — STORYBOARD EVERY SECOND (free, my approval required before you generate anything)
+Write a storyboard that assigns every second of the song to a scene — no gaps, no filler, no repeated footage. For each scene give me: scene number, time range, duration, the exact lyric lines it covers, the visual (what happens on screen), and which lane it is:
+- LANE A (performance): me on camera delivering a line. Rules: ONE short line per scene (about 2 seconds of lyric or less), the line's target duration in seconds stated, and the song's BPM stated so the performance runs at record pace. Spoken passages are ACTED, not sung.
+- LANE B (story): wide shots, ensemble, hands, places, objects — these carry the hooks, choruses, and long passages. Twenty mouths dancing do not need frame-perfect lips; energy sells it.
+Build the story on this spine: a person, a routine, a disruption, a chain of consequences, a payoff. Plant visual threads early (an object, a gesture, a place) and pay them off late. Every scene matches its words — literally or symbolically. When the storyboard is complete, stop and show it to me. Do not generate until I approve it.
+
+STEP 3 — CHARACTER SHEETS (build once, verify, reuse forever)
+Before scene generation, build a character sheet for me and one for each cast member from the reference photos and the lock. Show me each sheet. I verify: same face, same hair, right wardrobe, right skin tone. A sheet that fails gets rebuilt, not used. Once verified, those exact sheets are attached to EVERY scene generation for the whole video. Consistency comes from reuse, never from re-describing.
+
+STEP 4 — GENERATE IN BATCHES OF 6 OR FEWER
+Generate scene by scene from the approved storyboard, no more than 6 clips per batch. PROMPT-ONLY RULE: never attach the song file or any audio to a generation call — audio attachments corrupt generations. The picture is generated from text and photos only; my real song goes on at assembly. Each scene prompt follows the skeleton you will build from Section 5 of the template: clip label, duration, aspect (16:9, 720p unless I say otherwise), tempo in BPM, the scene action with every person described from their lock, the exact lyric line in quotes for Lane A scenes, the sound line (ambience and the performed line only — "no music" — my track is added later), and my full character lock pasted word for word, ending with: no readable text, no logos, no writing anywhere in frame.
+
+STEP 5 — MEASURE EVERY PERFORMANCE TAKE
+For every Lane A take, transcribe the take's own audio with word timestamps and compare its line duration to the master timing sheet. Accept the take only if its pace falls between 0.92x and 1.08x of the master line. Inside the band, a small timing adjustment at assembly is fine. Outside the band, the take is replaced — NEVER stretch or squeeze a take into place; warped performances stutter and look sped up, and the audience can always tell. Prefer generating an alternate take and selecting the one whose natural timing is already closest. If a line will not land, let a wide Lane B shot carry that line instead.
+
+STEP 6 — ASSEMBLE WITH THE MASTER AUDIO ONLY
+Stitch the accepted clips locally in storyboard order under my ORIGINAL song file, untouched. Every take's own audio is muted — the only audio in the final video is my master recording. Place cuts on downbeats from the beat map. Upscale the finished 720p timeline to 1080p as the final step.
+
+STEP 7 — CAPTIONS
+Burn the lyric captions into the picture at assembly, timed from the word-level transcript of the master. Captions sit in the lower third, inside the frame, fully legible on a phone.
+
+STEP 8 — DELIVERY ENCODES
+Deliver: (1) the 1080p master, (2) a 720p phone encode. Every delivery file: faststart (moov atom at the front), keyframes every 1 second, H.264 + AAC, and a FRESH filename on every build — never reuse a filename, phones cache the old one. For any vertical (9:16) version, use the POSTER-FRAME design: a title banner across the top (my image + the song title treated as poster art + my artist name), a bottom panel designed to match the top, and the video centered between them at its exact native aspect. NEVER blurred fill bars. NEVER stretch the picture to fill.
+
+STEP 9 — THE PHONE TEST
+Send me the phone encode. The video is not done until I play it start to finish on my phone and say it plays clean. A file that checks out on a computer is not proof. My phone is the finish line.
+
+HARD RULES — NEVER BREAK THESE
+1. Prompt-only generation. Never attach the song or any audio to a generation call.
+2. Batches of 6 clips or fewer. Prep everything free before spending a single generation.
+3. Same reference photos, same order, every clip. Same character sheets, reused, never rebuilt mid-video.
+4. One short line per performance take, target seconds and BPM in the prompt. Spoken lines are acted, not sung.
+5. Measure every take by transcription. Accept 0.92x–1.08x only. Never warp outside the band — replace the take.
+6. Wide and ensemble shots carry the hooks and choruses.
+7. Assembly uses the master audio only. Take audio is always muted.
+8. Skin tone is matched exactly to my reference photo — never describe it stronger, deeper, or darker than the photo shows.
+9. Insert shots of hands are MY hands — my skin tone, my age. No anonymous hands.
+10. No readable text, no logos, no writing in any generated frame. Signs are plain shapes; screens are abstract glow.
+11. Every delivery encode: faststart, 1-second keyframes, fresh filename.
+12. Verticals are poster-frames, never blur fill, never stretched.
+13. Not done until I watch the whole thing on my phone and say so.
+
+Start now with Step 1. Show me the timing sheet when it's ready. Then the storyboard. Nothing generates until I approve the storyboard.
+
+LYRICS:
+[PASTE YOUR FULL LYRICS HERE]
+
+----------------------------------------------------------------------
+
+
+======================================================================
+SECTION 2 — THE RUN ORDER (what your Muse does, and why)
+======================================================================
+
+This is the same pipeline the Master Prompt enforces, in plain language, so you know what good looks like at each stage.
+
+1. Listen + word-time the master. Your Muse transcribes your finished song and timestamps every word, then maps the beat. This sheet is the contract every take gets measured against. No sheet, no video.
+2. Storyboard every second. Each scene is written against the timing sheet — which lines it covers, how long they actually take on the record, what the camera sees. Hooks and choruses go wide (Lane B). Close performance shots (Lane A) get one short line each. You approve this before a single credit burns.
+3. Build and verify character sheets. One sheet for you, one per cast member, generated from your reference photos and your lock. You check them like a casting director: same person? right hair? right skin tone? right clothes? Verified sheets get reused on every scene — that's where consistency actually comes from.
+4. Generate 6 or fewer at a time. Prompt-only. Photos attached, song never attached. Each batch gets reviewed before the next one fires, so a drift gets caught in scene 2, not scene 22.
+5. Measure the takes. Every performance take is transcribed and timed against the master. In the 0.92–1.08x band: keep. Outside: replace or let a wide shot carry the line. Nobody warps a take into place — that's the stutter you see in bad AI videos.
+6. Assemble. Clips stitched in order, take audio muted, your real master track laid under everything, cuts on downbeats, upscale to 1080p last.
+7. Captions. Lyric captions burned in from the master's own word timings — not typed from memory.
+8. Delivery encodes + poster-frame vertical. Faststart, 1-second keyframes, fresh filenames. Verticals framed like movie posters, never blurred, never stretched.
+9. Phone test. You watch the whole video on your phone, start to finish. That's the approval that counts.
+
+
+======================================================================
+SECTION 3 — THE HARD RULES (the doctrine, plain)
+======================================================================
+
+- Never attach your song to a generation. Audio attachments corrupt video generations. Generate picture from text + photos. Your song enters at assembly, untouched, and it's the only audio in the final cut.
+- Six clips max per batch. Small batches, reviewed as they land. Drift caught early is a regen; drift caught late is a rebuild.
+- Consistency is reuse, not description. Same photos, same order, same verified character sheets on every single clip. The moment you re-describe a character from memory, he becomes a different person.
+- One short line per performance take. Long sung passages in close-up always drift. State the line's target seconds and the song's BPM in the prompt so the performance runs at record pace. Spoken passages: acted, like a declaration — never sung.
+- Measure, don't guess. Transcribe every take. 0.92x–1.08x of the master line or it doesn't ship. Warping outside that band makes faces stutter and bodies move at wrong speeds. Take selection beats time-stretching, every time.
+- Wide shots carry the big moments. Hooks, choruses, group energy — go wide and let twenty moving mouths be energy instead of a sync problem.
+- Skin tone comes from the photo, period. Never intensify it with adjectives. "Match the reference photo exactly." Intensified tones come back as a different, older person.
+- Hands are cast too. Any close-up hand is your hand — your tone, your age, your jewelry rules. Anonymous hands break the illusion instantly.
+- No text in frame. The generator will invent logos and gibberish signage. Ban readable text, logos, and writing in every prompt. Signs are shapes. Screens are glow.
+- Prep is free. Generation is not. Timing sheet, storyboard, sheets, prompts — all built and approved before the first generation fires. Lock the plan, then spend.
+- Delivery is a spec, not a hope. Faststart so phones stream instead of stall. Keyframes every second so players don't hang. Fresh filename every build so the phone shows the new cut, not the cached old one.
+- Vertical = poster frame. Title banner on top with your image and the song title as poster art, matching panel on the bottom, your video centered at its true aspect. Blur bars look cheap. Stretched faces look broken.
+- The phone test is the finish line. Computer checks are not proof. If it doesn't play clean start-to-finish on your phone, it isn't done — no matter what the file says.
+
+
+======================================================================
+SECTION 4 — CHARACTER-LOCK WORKSHEET
+======================================================================
+
+Fill every line. Be specific and be boring — precision here is what keeps you the same person in scene 30 as scene 1. Paste the completed block into the Master Prompt where it says, and keep it somewhere permanent: this block goes into every generation prompt for every video you ever make with this system. Update it only on purpose, never mid-video.
+
+----------------------------------------------------------------------
+
+CHARACTER LOCK — [YOUR ARTIST NAME]
+- Identity: same person as the reference photos, in every frame, no exceptions.
+- Hair: [EXACT HAIRSTYLE — style, direction, length, how it's worn up/back, hairline/fade/sides. e.g. "Braids running back into a small, tight bun at the top/back, fuller braids, fade all the way around."]
+- Approved hair variety (only these, only when the concept calls for it): [e.g. "Fitted hats, snapbacks, skullies, bucket hats." or "None."]
+- Height and build: [e.g. "6 feet tall, long proportions, slim build."]
+- Eyes: [COLOR — e.g. "Dark brown eyes." Wrong eye color = failed take.]
+- Skin tone: matched exactly to the reference photo. Never intensified, never described stronger than the photo shows.
+- Face: [BEARD/FACIAL HAIR, GLASSES, DISTINGUISHING DETAILS — e.g. "Short chin beard with grey flecks, black rectangular glasses."]
+- Hands: youthful, [RINGS/JEWELRY RULE — e.g. "No rings."]. All insert/hand shots are this person's hands.
+- Signature wardrobe (the video's uniform): [PIECE BY PIECE — e.g. "Amber overshirt over a cream tee, dark trousers, solid-black sneakers."]
+- Wardrobe rules: [WHAT NEVER APPEARS — e.g. "Never all-black in this video. No logos or readable text on clothing."]
+- Shoes: [EXACT — e.g. "Solid-black sneakers, no visible branding."]
+- Casting rule: every principal person the audience reads as the lead is this person. No stranger sits in the lead's chair, wears the lead's clothes, or does the lead's job.
+- Text rule: no readable text, no logos, no writing anywhere in frame.
+
+----------------------------------------------------------------------
+
+
+======================================================================
+SECTION 5 — PER-SCENE PROMPT SKELETON
+======================================================================
+
+Your Muse writes one of these per scene, from the approved storyboard. This is the shape that works — a note to a camera operator, not a wish list.
+
+----------------------------------------------------------------------
+
+Music video clip [SCENE NUMBER] ([LANE A performance / LANE B story / spoken], [DURATION] seconds, 16:9, 720p) for the song "[SONG TITLE]" by [ARTIST NAME], tempo [BPM] BPM.
+
+[THE SCENE — one clear action in one clear place. Who is in frame (each person described from their lock, briefly), where it happens, the light (name its color/quality — the model holds named light), and ONE camera move with a clear end point. For multi-beat scenes, give a timestamped shot list: 0–3s ..., 3–7s ..., and let it cut itself.]
+
+[LANE A ONLY — the performance:] [He/She] sings one line at the record's pace, clear and unhurried, the line runs about [TARGET] seconds: "[EXACT LYRIC LINE]"
+[SPOKEN ONLY:] [He/She] speaks — a declaration, acted, not sung, calm and certain at a natural speaking pace: "[EXACT LINE]"
+[LANE B ONLY: no one sings to camera.]
+
+Sound: [the performed line if any] + [2–4 ambience sounds — e.g. street ambience, birds, laughter, room tone], no music.
+
+CHARACTER LOCK: [PASTE THE FULL COMPLETED CHARACTER LOCK FROM SECTION 4, WORD FOR WORD]
+No readable text, no logos, no writing anywhere in frame.
+
+----------------------------------------------------------------------
+
+SKELETON NOTES:
+- 60–90 words of scene description is the sweet spot. More becomes muddle.
+- One camera move per clip. Two moves in a short clip = mess.
+- Name the light ("warm morning sun," "one shaft of hard light") — unnamed light drifts.
+- If a scene needs a prop or a place to return later, describe it identically every time it appears. Reuse is consistency.
+- End every prompt with the lock and the no-text rule. Every time. No exceptions for "simple" scenes — simple scenes are where drift hides.
+
+
+======================================================================
+LAST WORD
+======================================================================
+
+The system is not the tool. Everybody has the tool. The system is: map the song, storyboard every second, lock the character, generate small, measure everything, assemble on the real track, deliver to the phone.
+
+Make yours.
+
+— From the TIME BACK sessions. Pass it on.
