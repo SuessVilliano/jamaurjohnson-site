@@ -107,6 +107,7 @@ const SOURCE_TAGS: Record<string, string> = {
   "book-a-call": "Book A Call Request",
   chat: "Chat Lead",
   "video-template": "Music Video Template",
+  "source-code-access": "Source Code Early Access",
 };
 
 export type GhlLead = {
