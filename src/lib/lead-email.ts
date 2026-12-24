@@ -17,7 +17,8 @@ export type LeadSource =
   | "chat"
   | "questionnaire"
   | "audit"
-  | "highlevel";
+  | "highlevel"
+  | "video-template";
 
 export type LeadPayload = {
   source: LeadSource;
@@ -40,6 +41,7 @@ const SOURCE_LABEL: Record<LeadSource, string> = {
   questionnaire: "GET STARTED QUESTIONNAIRE",
   audit: "LIV8 PERSPECTIVE · AUDIT REQUEST",
   highlevel: "LIV8 AI · HIGHLEVEL OPERATIONS AUDIT",
+  "video-template": "MUSIC VIDEO TEMPLATE",
 };
 
 function escapeHtml(s: string) {

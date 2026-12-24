@@ -106,6 +106,7 @@ const SOURCE_TAGS: Record<string, string> = {
   "exit-intent": "Exit Intent Optin",
   "book-a-call": "Book A Call Request",
   chat: "Chat Lead",
+  "video-template": "Music Video Template",
 };
 
 export type GhlLead = {
