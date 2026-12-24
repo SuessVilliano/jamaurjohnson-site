@@ -28,8 +28,8 @@ export function Footer() {
           </div>
         </div>
 
-        {/* Google review CTA */}
-        <div className="mt-12 flex justify-center">
+        {/* Google review + Muse referral CTAs */}
+        <div className="mt-12 flex flex-wrap justify-center gap-4">
           <a
             href="https://g.page/r/CfRDdHa0s75BEBM/review"
             target="_blank"
@@ -47,6 +47,27 @@ export function Footer() {
                 Worked with Jamaur?
               </span>
               <span className="block font-medium">Leave a Google review</span>
+            </span>
+            <span className="text-cyan-300 transition-transform group-hover:translate-x-0.5">→</span>
+          </a>
+          <a
+            href="https://muse.ai/join"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group inline-flex items-center gap-3 rounded-full glass px-5 py-3 text-sm text-white/85 hover:text-white hover:bg-white/10 transition-colors"
+          >
+            <span
+              aria-hidden="true"
+              className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-gradient-to-br from-cyan-400 to-sky-600 text-[11px] font-bold text-white"
+              style={{ fontFamily: "var(--font-orbitron)" }}
+            >
+              M
+            </span>
+            <span>
+              <span className="block text-[10px] uppercase tracking-[0.28em] text-white/55">
+                Build with Muse
+              </span>
+              <span className="block font-medium">Join with code 15UB1Q</span>
             </span>
             <span className="text-cyan-300 transition-transform group-hover:translate-x-0.5">→</span>
           </a>
