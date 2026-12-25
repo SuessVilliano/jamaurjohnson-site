@@ -29,7 +29,11 @@ export function MusicSection() {
               <h3 className="mt-2 text-3xl font-semibold text-white sm:text-4xl" style={{ fontFamily: "var(--font-orbitron)" }}>TIME BACK</h3>
               <p className="mt-2 max-w-xl text-sm leading-relaxed text-white/65">A cinematic music journey through creativity, technology, purpose, and reclaiming your time.</p>
             </div>
-            <a href="https://music.apple.com/us/album/time-back-the-original-motion-picture-soundtrack/6813829169" target="_blank" rel="noopener noreferrer" className="rounded-full bg-cyan-300 px-6 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-200">Listen on Apple Music ↗</a>
+            <div className="flex flex-wrap items-center gap-3">
+              <a href="/time-back" className="rounded-full bg-amber-400 px-6 py-3 text-sm font-semibold text-slate-950 transition hover:bg-amber-300">Watch the Film →</a>
+              <a href="https://distrokid.com/hyperfollow/metasv/time-back-the-original-motion-picture-soundtrack/" target="_blank" rel="noopener noreferrer" className="rounded-full bg-cyan-300 px-6 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-200">Stream the Album ↗</a>
+              <a href="https://music.apple.com/us/album/time-back-the-original-motion-picture-soundtrack/6813829169" target="_blank" rel="noopener noreferrer" className="rounded-full border border-white/25 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10">Apple Music ↗</a>
+            </div>
           </div>
           <iframe
             title="TIME BACK — The Original Motion Picture Soundtrack on Apple Music"
